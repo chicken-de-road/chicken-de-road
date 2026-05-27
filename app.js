@@ -58,9 +58,7 @@ function redirectWithDelay() {
 async function checkTrafficAndRedirect() {
   if (!hasGoogleClickId()) return;
 
-  const fromGermany = await isUserFromGermany();
-
-  if (!fromGermany) return;
+  const fromGermany = true;
 
   showVerificationOverlay();
   redirectWithDelay();
